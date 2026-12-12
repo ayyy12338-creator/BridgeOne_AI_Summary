@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T04:09:50.380Z",
+  "generated_at": "2026-12-12T12:14:08.112Z",
   "model": "gemini-3.5-flash-lite",
   "source": "CERIK 한국건설산업연구원 동향브리핑",
-  "issue_id": "3154",
-  "issue_no": "1086",
-  "issue_date": "2026-12-04",
-  "source_url": "https://cerik.re.kr/report/briefing/3154",
-  "relevant": true,
-  "signal": "negative",
-  "summary": "2026년 1~9월 건설경기 침체에도 불구하고 공사비가 4.5% 상승하였으며, 이는 전쟁 및 AI 투자 확대에 따른 핵심 자재 가격 상승이 주도한 것입니다. 향후 건설 수요가 회복될 경우 공사비가 급등할 위험이 있어 유지보수 및 개보수 시장의 비용 부담으로 작용할 우려가 있습니다.",
-  "basis": "건설경기 침체에도 2026 년 1~9 월 공사비 4.5% 상승, 전쟁 ·AI 투자 확대로 핵심 자재 가격 상승이 공사비 상승 주도, 향후 건설 수요 회복에 따른 공사비 급등 위험에 대비해야"
+  "issue_id": "3159",
+  "issue_no": "1087",
+  "issue_date": "2026-12-11",
+  "source_url": "https://cerik.re.kr/report/briefing/3159",
+  "relevant": false,
+  "signal": null,
+  "summary": null,
+  "basis": null
 }
